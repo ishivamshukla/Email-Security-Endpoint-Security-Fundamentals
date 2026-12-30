@@ -1895,7 +1895,7 @@ Next steps:
 
 # PART G — FINAL STUDY CHECKLIST
 
-## Section 15 — Email Security Fundamentals
+## Section 1 — Email Security Fundamentals
 
 - [ ] 1. Introduction to Email Security
 - [ ] 2. Email Architecture and Communication Flow
@@ -1913,7 +1913,7 @@ Next steps:
 - [ ] 14. Email Threat Investigation
 - [ ] 15. Email Incident Response
 
-## Section 16 — Endpoint Security Fundamentals
+## Section 2 — Endpoint Security Fundamentals
 
 - [ ] 1. Introduction to Endpoint Security
 - [ ] 2. Endpoint Security Architecture
